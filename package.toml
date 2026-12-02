@@ -5,16 +5,16 @@ uri = 'build/buildpack.tgz'
 uri = 'docker://docker.io/paketobuildpacks/ca-certificates:3.14.8'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/upx:4.3.14'
+uri = 'docker://docker.io/paketobuildpacks/upx:4.3.15'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/bellsoft-liberica:11.10.6'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/syft:2.44.2'
+uri = 'docker://docker.io/paketobuildpacks/syft:2.44.3'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/leiningen:4.17.10'
+uri = 'docker://docker.io/paketobuildpacks/leiningen:4.17.11'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/gradle:8.10.0'
@@ -29,13 +29,13 @@ uri = 'docker://docker.io/paketobuildpacks/sbt:6.25.4'
 uri = 'docker://docker.io/paketobuildpacks/executable-jar:6.17.9'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/spring-boot:5.41.1'
+uri = 'docker://docker.io/paketobuildpacks/spring-boot:5.41.2'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/datadog:6.15.5'
+uri = 'docker://docker.io/paketobuildpacks/datadog:6.15.6'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/native-image:5.19.5'
+uri = 'docker://docker.io/paketobuildpacks/native-image:5.19.6'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/procfile:5.15.10'
