@@ -72,7 +72,7 @@ optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/native-image'
-version = '5.19.6'
+version = '5.19.7'
 
 [[order.group]]
 id = 'paketo-buildpacks/procfile'
