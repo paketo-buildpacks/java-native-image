@@ -32,7 +32,7 @@ version = '11.10.6'
 
 [[order.group]]
 id = 'paketo-buildpacks/syft'
-version = '2.44.3'
+version = '2.44.4'
 optional = true
 
 [[order.group]]
@@ -62,17 +62,17 @@ optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/spring-boot'
-version = '5.42.0'
+version = '5.42.1'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/datadog'
-version = '6.15.6'
+version = '6.15.7'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/native-image'
-version = '5.19.7'
+version = '5.19.8'
 
 [[order.group]]
 id = 'paketo-buildpacks/procfile'
