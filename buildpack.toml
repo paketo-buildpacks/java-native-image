@@ -32,7 +32,7 @@ version = '12.3.0'
 
 [[order.group]]
 id = 'paketo-buildpacks/syft'
-version = '2.44.4'
+version = '2.44.5'
 optional = true
 
 [[order.group]]
@@ -62,12 +62,12 @@ optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/spring-boot'
-version = '5.42.1'
+version = '5.42.2'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/datadog'
-version = '6.15.7'
+version = '6.15.8'
 optional = true
 
 [[order.group]]
