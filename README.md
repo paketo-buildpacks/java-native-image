@@ -9,7 +9,7 @@ The Paketo Buildpack for Java Native Image is a Cloud Native Buildpack with an o
 * [`paketo-buildpacks/ca-certificates`](https://github.com/paketo-buildpacks/ca-certificates)
 * [`paketo-buildpacks/environment-variables`](https://github.com/paketo-buildpacks/environment-variables)
 * [`paketo-buildpacks/executable-jar`](https://github.com/paketo-buildpacks/executable-jar)
-* [`paketo-buildpacks/bellsoft-liberica`](https://github.com/paketo-buildpacks/bellsoft-liberica)
+* [`paketo-buildpacks/jvm-vendors`](https://github.com/paketo-buildpacks/jvm-vendors)
 * [`paketo-buildpacks/datadog`](https://github.com/paketo-buildpacks/datadog)
 * [`paketo-buildpacks/gradle`](https://github.com/paketo-buildpacks/gradle)
 * [`paketo-buildpacks/image-labels`](https://github.com/paketo-buildpacks/image-labels)
